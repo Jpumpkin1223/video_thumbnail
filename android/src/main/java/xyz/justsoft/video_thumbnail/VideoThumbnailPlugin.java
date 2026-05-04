@@ -54,6 +54,7 @@ public class VideoThumbnailPlugin implements FlutterPlugin, MethodCallHandler {
     }
 
     @Override
+    @SuppressWarnings("unchecked")
     public void onMethodCall(@NonNull MethodCall call, @NonNull final Result result) {
         final Map<String, Object> args = call.arguments();
 
@@ -92,6 +93,7 @@ public class VideoThumbnailPlugin implements FlutterPlugin, MethodCallHandler {
         });
     }
 
+    @SuppressWarnings("deprecation")
     private static Bitmap.CompressFormat intToFormat(int format) {
         switch (format) {
             default:
